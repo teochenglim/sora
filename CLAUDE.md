@@ -27,5 +27,8 @@ Go 1.26+ binary unifying AI alert classification and tiered K8s auto-remediation
 - All external calls (AI/K8s/Redis/Slack/Telegram) take `context.Context` with timeout.
 - Config: `configs/config.yaml` (Viper, `${ENV_VAR}` substitution, SIGHUP hot-reload for rules.yaml).
 
+## Git
+- NEVER run `git commit` (or `git add`/`git push`). The user commits themselves. Suggest a commit message in chat instead.
+
 ## Details live in skills, not here
 For prompt schemas, rule YAML structure, metric names, API endpoints, Helm/K8s specifics, and the full architecture diagram: invoke the `sora-architecture` skill. Don't duplicate that content here — this file stays a quick-reference dictionary only.
